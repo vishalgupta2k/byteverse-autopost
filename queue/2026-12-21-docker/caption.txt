@@ -1,0 +1,26 @@
+Docker Interview Notes — Backend Series Part 3 🐳⚙️
+
+Backend or DevOps interview coming up? Save this — Docker questions show up in almost every round now.
+
+📌 Inside:
+1️⃣ Build · Ship · Run: what Docker really is
+2️⃣ Containers vs VMs
+3️⃣ Images, containers, registries & volumes
+4️⃣ Writing a Dockerfile (+ layer caching)
+5️⃣ Multi-stage builds & best practices
+6️⃣ Commands you'll use daily
+7️⃣ Volumes & networking
+8️⃣ Docker Compose: API + Postgres + Redis
+9️⃣ Compose vs Kubernetes + production checklist
+🔟 Rapid-fire interview Q&A
+
+💡 Does EXPOSE actually publish a port? Answer on slide 10 👉
+
+💾 SAVE for your next interview
+📤 SHARE with a backend buddy
+💬 Comment "DOCKER" for Part 4
+
+Parts 1 & 2 (Node.js, REST APIs) are on my profile 👆
+Follow @byteverse.daily for daily coding & interview content 🚀
+
+#docker #devops #backenddeveloper #softwareengineer #codinginterview

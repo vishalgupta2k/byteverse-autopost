@@ -2,7 +2,7 @@ name: Wait and publish on time
 
 # GitHub's 30-minute timer can be hours late on quiet repos.
 # Whenever a post is queued, this run waits until its exact publish time
-# (up to ~23 h ahead, in chained 5h50m steps) and then publishes it.
+# (up to ~29 h ahead, in chained 5h50m steps) and then publishes it.
 
 on:
   push:
@@ -77,8 +77,24 @@ jobs:
           echo "seconds until next post: $W"
           if [ "$W" -gt 0 ]; then S=$(( W < STEP_MAX ? W : STEP_MAX )); echo "sleeping $S s"; sleep "$S"; fi
 
-  publish:
+  wait5:
     needs: wait4
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Wait for the next post
+        run: |
+          W=$(python autopost.py next-wait)
+          echo "seconds until next post: $W"
+          if [ "$W" -gt 0 ]; then S=$(( W < STEP_MAX ? W : STEP_MAX )); echo "sleeping $S s"; sleep "$S"; fi
+
+  publish:
+    needs: wait5
     runs-on: ubuntu-latest
     timeout-minutes: 40
     concurrency:
