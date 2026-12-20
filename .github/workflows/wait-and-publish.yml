@@ -2,7 +2,8 @@ name: Wait and publish on time
 
 # GitHub's 30-minute timer can be hours late on quiet repos.
 # Whenever a post is queued, this run waits until its exact publish time
-# (up to ~29 h ahead, in chained 5h50m steps) and then publishes it.
+# (up to ~29 h ahead, in chained 5h50m steps),
+# publishes, then restarts itself for the next queued post - so a whole week stays on time. and then publishes it.
 
 on:
   push:
@@ -12,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  actions: write                     # lets the waiter restart itself for the next post
 
 env:
   STEP_MAX: "21000"                  # 5h50m: a single job may run at most 6 h
@@ -20,6 +22,9 @@ jobs:
   wait1:
     runs-on: ubuntu-latest
     timeout-minutes: 360
+    concurrency:
+      group: waiter
+      cancel-in-progress: true
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -35,6 +40,9 @@ jobs:
     needs: wait1
     runs-on: ubuntu-latest
     timeout-minutes: 360
+    concurrency:
+      group: waiter
+      cancel-in-progress: true
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -50,6 +58,9 @@ jobs:
     needs: wait2
     runs-on: ubuntu-latest
     timeout-minutes: 360
+    concurrency:
+      group: waiter
+      cancel-in-progress: true
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -65,6 +76,9 @@ jobs:
     needs: wait3
     runs-on: ubuntu-latest
     timeout-minutes: 360
+    concurrency:
+      group: waiter
+      cancel-in-progress: true
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -81,6 +95,9 @@ jobs:
     needs: wait4
     runs-on: ubuntu-latest
     timeout-minutes: 360
+    concurrency:
+      group: waiter
+      cancel-in-progress: true
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -122,3 +139,11 @@ jobs:
             git commit -m "Log published post"
             git pull --rebase origin main && git push
           fi
+      - name: Start the countdown to the next queued post
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git pull -q origin main
+          W=$(python autopost.py next-wait)
+          echo "next post in: $W s"
+          if [ "$W" -ge 0 ]; then gh workflow run wait-and-publish.yml --ref main --repo "$GITHUB_REPOSITORY"; fi

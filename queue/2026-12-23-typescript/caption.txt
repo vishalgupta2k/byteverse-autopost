@@ -1,0 +1,23 @@
+TypeScript Interview Notes — 8 slides 🔷
+
+Using React or Node at work? TypeScript is now expected. Save these notes before your next interview.
+
+📌 Inside:
+1️⃣ What TypeScript really adds
+2️⃣ Basic types + any vs unknown vs never
+3️⃣ interface vs type (most asked!)
+4️⃣ Unions & narrowing
+5️⃣ Generics explained simply
+6️⃣ Utility types: Partial, Pick, Omit, Record…
+7️⃣ Tricky Qs: as const, satisfies, enums
+8️⃣ Rapid-fire Q&A
+
+💡 Do TypeScript types exist at runtime? Answer on slide 7 👉
+
+💾 SAVE for revision
+📤 SHARE with a friend learning TypeScript
+💬 Comment "TS" for more TypeScript notes
+
+Follow @byteverse.daily for daily coding & interview content 🚀
+
+#typescript #javascript #webdevelopment #reactjs #codinginterview

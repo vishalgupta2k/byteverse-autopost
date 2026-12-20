@@ -1,0 +1,24 @@
+Kafka & Message Queues — Backend Series Part 5 📨
+
+Event-driven systems power Uber, Netflix and every big backend. Here's Kafka in 8 slides — the interview-ready version.
+
+📌 Inside:
+1️⃣ What Kafka really is
+2️⃣ Topics, partitions, offsets & brokers
+3️⃣ How ordering works
+4️⃣ Consumer groups & scaling
+5️⃣ At-least-once vs exactly-once
+6️⃣ Kafka vs RabbitMQ vs SQS
+7️⃣ Producer & consumer code
+8️⃣ Rapid-fire Q&A
+
+💡 How many consumers can read a topic in parallel? Slide 4 👉
+
+💾 SAVE for your next interview
+📤 SHARE with a backend buddy
+💬 Comment "KAFKA" for more of the Backend Series
+
+Parts 1–4 are on my profile 👆
+Follow @byteverse.daily for daily coding & interview content 🚀
+
+#kafka #backenddeveloper #systemdesign #softwareengineer #microservices

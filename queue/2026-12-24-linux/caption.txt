@@ -1,0 +1,23 @@
+Linux Commands Every Developer Needs 🐧
+
+SSH into a server and freeze? Save this. The commands you'll actually use for files, search, permissions, processes, networking and logs.
+
+📌 Inside:
+1️⃣ Why every dev needs Linux
+2️⃣ Files & folders
+3️⃣ grep, find & pipes
+4️⃣ Permissions: what chmod 755 means
+5️⃣ Processes: ps, kill, lsof
+6️⃣ Networking: curl, ss, ssh, scp
+7️⃣ Disk, services & logs
+8️⃣ One-liner cheat sheet
+
+💡 kill vs kill -9 — do you know the difference? Slide 5 👉
+
+💾 SAVE for your next SSH session
+📤 SHARE with a friend who fears the terminal
+💬 Comment "LINUX" for a printable cheat sheet
+
+Follow @byteverse.daily for daily dev notes 🚀
+
+#linux #devops #programming #softwaredeveloper #backenddeveloper

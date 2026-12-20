@@ -1,0 +1,19 @@
+🚨 Critical Node.js bug in JSON.parse() — update now
+
+If you run Node.js 26, a bug in JSON.parse() (CVE-2026-143945) can crash your server — and a working code-execution exploit was reported against Node 26.15.0. Catching the error doesn't help.
+
+✅ Node 26 → upgrade to 26.15.1
+✅ Node 22 / 24 → not affected by this one, but make sure you're on 22.24.0 / 24.24.0 (17 other CVEs fixed on Dec 9)
+✅ Rebuild Docker images + restart every Node process
+
+There is no workaround. The official advisory says: "Upgrading is the only fix."
+
+Swipe for: what went wrong, who's affected, the exact fix commands and the 4 high-severity CVEs from the Dec 9 release 👉
+
+Sources: nodejs.org/en/blog/vulnerability
+
+📤 SHARE with your team today
+💾 SAVE the checklist
+Follow @byteverse.daily for security alerts that matter to developers
+
+#nodejs #cybersecurity #javascript #backenddeveloper #devops
