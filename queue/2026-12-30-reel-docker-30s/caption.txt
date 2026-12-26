@@ -1,0 +1,15 @@
+"It works on my machine" 😤 → Docker fixes that. Docker in 30 seconds 🐳
+
+Build → Ship → Run
+📄 Dockerfile: the recipe (base image, code, dependencies)
+📦 Image: docker build -t app .
+☁️ Registry: docker push you/app
+🚀 Container: docker run -p 3000:3000 app
+
+Image = class, Container = object. One image, many running containers.
+
+📚 Full Docker notes are on our page
+🔖 Save · 📤 Share with your team
+👉 Follow @byteverse.daily
+
+#docker #devops #backend #softwareengineering #byteversedaily
