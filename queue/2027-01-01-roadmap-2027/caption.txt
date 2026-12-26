@@ -1,0 +1,17 @@
+Happy New Year! 🎉 Your developer roadmap for 2027 🚀
+
+1️⃣ Fundamentals: JS/TS or Python + DSA basics
+2️⃣ Git & Linux
+3️⃣ Backend & databases
+4️⃣ Docker & cloud
+5️⃣ System design
+6️⃣ AI engineering: LLM APIs, RAG, agents
+
+Build one project per stage. Projects beat certificates.
+Swipe for project ideas, daily habits and your 2027 checklist 👉
+
+💬 Comment the stage you're on
+🔖 Save it and check back every month
+👉 Follow @byteverse.daily for the whole journey
+
+#developerroadmap #learntocode #softwareengineer #codinglife #byteversedaily

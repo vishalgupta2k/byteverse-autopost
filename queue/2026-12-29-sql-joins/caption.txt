@@ -1,0 +1,15 @@
+SQL JOINs, explained visually 🔗 Same two tables in every example, so you can see exactly which rows come back.
+
+🔵 INNER: only matching rows
+⬅️ LEFT: all rows from A, NULL where there's no match
+➡️ RIGHT: all rows from B
+🔄 FULL OUTER: everything (MySQL: LEFT JOIN UNION RIGHT JOIN)
+✖️ CROSS: every row × every row
+🚫 Anti-join: LEFT JOIN … WHERE b.id IS NULL
+
+Swipe for the result tables + interview Q&A 👉
+
+🔖 Save before your next SQL round
+👉 Follow @byteverse.daily for the Database Series
+
+#sql #database #dataanalytics #codinginterview #byteversedaily

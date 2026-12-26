@@ -1,0 +1,16 @@
+What happens when you type a URL and press Enter? 🌍 The No. 1 system-design warm-up question.
+
+1️⃣ Parse the URL
+2️⃣ DNS lookup: domain → IP address
+3️⃣ TCP handshake: SYN → SYN-ACK → ACK
+4️⃣ TLS handshake: encrypt the connection
+5️⃣ Send the HTTP request
+6️⃣ Server: CDN → load balancer → app → DB
+7️⃣ Browser renders: DOM → CSSOM → layout → paint
+
+Swipe for the full breakdown 👉
+
+🔖 Save for your next interview
+👉 Follow @byteverse.daily
+
+#systemdesign #webdevelopment #networking #softwareengineer #byteversedaily

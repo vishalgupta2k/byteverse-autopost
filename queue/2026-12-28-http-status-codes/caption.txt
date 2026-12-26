@@ -1,0 +1,14 @@
+HTTP status codes cheat sheet 🌐 Every code your API should return, and the interview traps around them.
+
+✅ 2xx: it worked (200, 201, 204)
+↪️ 3xx: look elsewhere (301, 302, 304, 307, 308)
+⚠️ 4xx: client's fault (400, 401, 403, 404, 409, 422, 429)
+🔥 5xx: server's fault (500, 502, 503, 504)
+
+Interview trap: 401 = "who are you?" and 403 = "you can't do this".
+
+🔖 Save it for your next API build
+📤 Share with a backend buddy
+👉 Follow @byteverse.daily for the Backend Series
+
+#webdevelopment #backend #api #programming #byteversedaily
